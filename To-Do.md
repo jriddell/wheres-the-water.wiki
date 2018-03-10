@@ -12,3 +12,7 @@ there is a bit of confusion in the royal Dee, polhollic and inver muick.  Polhol
 
 ## Avon Lothian
 Low min 0.9
+
+## Tweed gauge used is Norham which is on the border with England near Berwick https://www.google.co.uk/maps/place/55°43'21.7%22N+2°09'48.1%22W/@55.722692,-2.3034488,11z
+But is marked as being in Peebles.  Different gauge is in Peebles
+
