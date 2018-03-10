@@ -9,3 +9,6 @@ Lyle says: I think the North Esk levels need updated. People now run it at over 
 ## Dee
 KITCHING:
 there is a bit of confusion in the royal Dee, polhollic and inver muick.  Polhollic is 3k upstream of inver muick.  The map shows them as a lot further than that.
+
+## Avon Lothian
+Low min 0.9
