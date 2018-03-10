@@ -13,6 +13,9 @@ Low min 0.9
 gauge used is Norham which is on the border with England near Berwick https://www.google.co.uk/maps/place/55°43'21.7%22N+2°09'48.1%22W/@55.722692,-2.3034488,11z
 But is marked as being in Peebles.  Different gauge is in Peebles
 * E-mailed Jim the river advisor
+* That's a good plan. The one I use whenever we have a Slalom at Fairnilee is the Peebles one.
+When it's at 0.6 at Peebles, that is where Fairnilee flattens out, bushes are covered and the eddies have all gone. The peaks etc at Fairnilee are usually about 4 hours afterwards.
+Also, there's no other significant addition from other rivers with Ettrick and Teviot joining further downstream.
 
 ## Teviot
 On rainchasers
