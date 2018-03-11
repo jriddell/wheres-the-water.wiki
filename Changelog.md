@@ -3,6 +3,7 @@
 * Added Tweed Peebles gauge
 * Remove Lower Black Water gauge (SEPA no longer provides it, please send calibrations for upper Black Water gauge if wanted http://apps.sepa.org.uk/waterlevels/default.aspx?sd=t&lc=234225)
 * Added South Esk as per discussion at https://www.facebook.com/groups/Scottish.Whitewater/permalink/1714763335225337
+* Make the dot images look like they're from this millenium
 
 # 10 March 2018
 * Fix coordinates for River Dee Polhollick gauge and Muick Invermuick gauge, request of river advisor
