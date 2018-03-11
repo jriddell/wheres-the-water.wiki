@@ -4,7 +4,8 @@ River Don Parkhill	http://apps.sepa.org.uk/waterlevels/default.aspx?sd=t&lc=2342
 * e-mailed river advistor lyle
 
 ## North Esk
-Lyle says: I think the North Esk levels need updated. People now run it at over 3 on the gauge and at I'd suggest it remains scrappy until 0.5 or maybe I'm getting snobby about what I want to paddle 😃
+* Lyle says: I think the North Esk levels need updated. People now run it at over 3 on the gauge and at I'd suggest it remains scrappy until 0.5 or maybe I'm getting snobby about what I want to paddle 😃
+* Turns out we're using the wrong gauge anyway, recalibrate for Inveriscadye http://apps.sepa.org.uk/waterlevels/default.aspx?sd=t&lc=371579
 
 ## Avon Lothian
 Low min 0.9
