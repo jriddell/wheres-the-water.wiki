@@ -1,3 +1,8 @@
+# 11 March 2018
+* Fixed location of Tweed Norham gauge (but it's not very useful I guess should be removed)
+* Added Tweed Peebles gauge
+* Remove Lower Black Water gauge (SEPA no longer provides it, please send calibrations for upper Black Water gauge if wanted http://apps.sepa.org.uk/waterlevels/default.aspx?sd=t&lc=234225)
+
 # 10 March 2018
 * Fix coordinates for River Dee Polhollick gauge and Muick Invermuick gauge, request of river advisor
 * Install cacheexclude and exclude page so current update times are shown
