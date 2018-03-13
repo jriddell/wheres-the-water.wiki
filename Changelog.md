@@ -1,3 +1,6 @@
+# 13 March 2018
+* Add icons for Needs Calibrations if scrape == huge
+
 # 11 March 2018
 * Fixed location of Tweed Norham gauge (but it's not very useful I guess should be removed)
 * Added Tweed Peebles gauge
