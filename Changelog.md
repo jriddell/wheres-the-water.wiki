@@ -1,4 +1,6 @@
 # 13 March 2018
+* Moved Dee and Muick points upstream for more spacing
+* Moved Lochay point to get in (Kenknock) and Dochart to get out (Killin) for spacing
 * Add icons for Needs Calibrations if scrape == huge
 
 # 11 March 2018
