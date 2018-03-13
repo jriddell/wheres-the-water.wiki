@@ -1,4 +1,5 @@
 # 13 March 2018
+* Moved Falloch (Lower) to get out for spacing with Falloch (Upper)
 * Moved Dee and Muick points upstream for more spacing
 * Moved Lochay point to get in (Kenknock) and Dochart to get out (Killin) for spacing
 * Add icons for Needs Calibrations if scrape == huge
