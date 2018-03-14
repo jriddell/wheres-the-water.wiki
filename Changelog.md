@@ -1,3 +1,8 @@
+# 14 March 2018
+* Tidy some names to clarify where duplicate river names
+* Add links to guidebook
+* Add grade (based on SCA guidebook mostly)
+
 # 13 March 2018
 * Moved Falloch (Lower) to get out for spacing with Falloch (Upper)
 * Moved Dee and Muick points upstream for more spacing
