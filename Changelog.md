@@ -3,6 +3,8 @@
 * Moved Dee and Muick points upstream for more spacing
 * Moved Lochay point to get in (Kenknock) and Dochart to get out (Killin) for spacing
 * Add icons for Needs Calibrations if scrape == huge
+* Add guidebook link, ww guidebook number, grade to rivers displayed on list view
+* Fix latest reading, PHP wanted the US date
 
 # 11 March 2018
 * Fixed location of Tweed Norham gauge (but it's not very useful I guess should be removed)
