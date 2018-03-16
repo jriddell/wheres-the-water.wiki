@@ -30,3 +30,13 @@ https://www.facebook.com/groups/Scottish.Whitewater/permalink/1714763335225337/
 https://www.ukriversguidebook.co.uk/rivers/scotland/north-east/south-esk
 * Judging from ukrivers looks like 0.7 scrape 1 low and something less than 2.5 huge. Does anyone have better calibrations for this river?
 * Not a fun trip at levels below about 0.7
+
+## Clyde
+Robert Craig suggests
+scrapeable: 0
+low min: 0.5
+medium min: 0.7
+high min: 1.2
+v high min: 2
+huge min:2
+
