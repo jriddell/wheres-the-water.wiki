@@ -1,5 +1,3 @@
-## River Don - Russel McGonnagal
-
 ## North Esk
 * Lyle says: I think the North Esk levels need updated. People now run it at over 3 on the gauge and at I'd suggest it remains scrappy until 0.5 or maybe I'm getting snobby about what I want to paddle 😃
 * Turns out we're using the wrong gauge anyway, Logie Mill is nearer the sea, recalibrate for Inveriscadye http://apps.sepa.org.uk/waterlevels/default.aspx?sd=t&lc=371579
@@ -22,10 +20,10 @@ http://rainchasers.com/river/teviot/b711-riverside-caravan-park
 
 ## Clyde
 Robert Craig suggests
-scrapeable: 0
-low min: 0.5
-medium min: 0.7
-high min: 1.2
-v high min: 2
-huge min:2
+* scrapeable: 0
+* low min: 0.5
+* medium min: 0.7
+* high min: 1.2
+* v high min: 2
+* huge min:2
 
