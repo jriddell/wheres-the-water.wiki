@@ -7,8 +7,8 @@ The WtW Rivers Team is a small group of people with access to add and edit the r
 
 To add a new gauge:
 * Fill in the form with suggested calibrations (or otherwise communicate with us)
-* Rivers being pondered with be added to [ToDo]
+* Rivers being pondered with be added to [[ToDo]]
 * WtW Rivers Team will chat with the relevant river advistors and anyone else with experience of the river
 * River added/edited
-* Change documented at [Changelog]
+* Change documented at [[Changelog]]
 
