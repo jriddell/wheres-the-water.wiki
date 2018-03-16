@@ -20,13 +20,6 @@ On rainchasers
 http://riverlevels.mobi/SiteDetails/Index/15001
 http://rainchasers.com/river/teviot/b711-riverside-caravan-park
 
-## South Esk (Angus)
-request from Dominic Williams
-https://www.facebook.com/groups/Scottish.Whitewater/permalink/1714763335225337/
-https://www.ukriversguidebook.co.uk/rivers/scotland/north-east/south-esk
-* Judging from ukrivers looks like 0.7 scrape 1 low and something less than 2.5 huge. Does anyone have better calibrations for this river?
-* Not a fun trip at levels below about 0.7
-
 ## Clyde
 Robert Craig suggests
 scrapeable: 0
