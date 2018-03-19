@@ -33,3 +33,4 @@ Robert Craig suggests
 * v high min: 2
 * huge min:2
 
+River advisor Robin not familiar with Clyde calibrations
