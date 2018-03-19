@@ -1,3 +1,9 @@
+## John Ross
+
+Go over his list
+https://drive.google.com/file/d/0B4sntDLfgW_kYk4zQmhjOW95NzlhMVRDSjhPbk5XUjE3R25J/view?usp=sharing
+
+
 ## North Esk
 * Lyle says: I think the North Esk levels need updated. People now run it at over 3 on the gauge and at I'd suggest it remains scrappy until 0.5 or maybe I'm getting snobby about what I want to paddle 😃
 * Turns out we're using the wrong gauge anyway, Logie Mill is nearer the sea, recalibrate for Inveriscadye http://apps.sepa.org.uk/waterlevels/default.aspx?sd=t&lc=371579
