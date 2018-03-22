@@ -1,3 +1,7 @@
+# 22 March 2018
+* Add reading to list view
+* Remove sidebar from new version
+
 # 16 March 2018
 * Add Water of Ruchill
 
