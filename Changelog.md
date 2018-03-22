@@ -1,6 +1,7 @@
 # 22 March 2018
 * Add reading to list view
 * Remove sidebar from new version
+* Added River Cuileig (Calum Peden)
 
 # 16 March 2018
 * Add Water of Ruchill
