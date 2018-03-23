@@ -2,6 +2,7 @@
 * Add reading to list view
 * Remove sidebar from new version
 * Added River Cuileig (Murray Peden)
+* Merge Kirsten's mobile friendly map
 
 # 16 March 2018
 * Add Water of Ruchill
