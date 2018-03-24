@@ -1,5 +1,5 @@
 # 24 March 2018
-* Start generating charts
+* Start generating charts and add links
 * Rename Garry to Garry (Great Glen)
 * Move Tweed (Peebles) to Tweed (Fairnilee)
 * Add uncalibrated Tweed (Makerstoun) using Boleside gauge
