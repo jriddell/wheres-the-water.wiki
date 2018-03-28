@@ -39,3 +39,6 @@ Robert Craig suggests
 River advisor Robin not familiar with Clyde calibrations
 
 Paul Crossan to send in more...
+
+## Code stuff:
+* external check for latest update being up to date
