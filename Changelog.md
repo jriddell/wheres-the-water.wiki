@@ -1,3 +1,14 @@
+# 29 March 2018
+* Map info popup closes when you click on the map
+* Icons and thumbnail for charts 
+* Add Einig Jon's calibrations
+* Update calibrations for Helmsdale, scape 0.8 -> 0.9, low 0.9 -> 1, medium 1 -> 1.2, high 1.1 -> 1.5, huge 1.3 -> 2.5
+* Update Brora low 1 -> 0.9, medium 1.2 -> 1.2, high 1.4 -> 1.6, huge 1.8 -> 2
+* Averon of Alness medium 1 -> 1.1, scrape 0.6 -> 0.7
+* Oykel scrape 0.5 -> 0.55, medium 1 -> 0.9, high 1.2 -> 1.5, huge 1.6 -> 2
+* Thurso low 0.5 -> 0.6, medium 0.7 -> 0.8, vhigh 1.2 -> 2, huge 1.4 -> 2.5
+* Add Corriemulzie
+
 # 24 March 2018
 * Start generating charts and add links
 * Rename Garry to Garry (Great Glen)
