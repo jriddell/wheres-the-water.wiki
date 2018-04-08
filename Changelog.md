@@ -1,3 +1,12 @@
+## 8 April
+* Clyde changed to Clyde (Stonebyres) to indicate levels are for that section not falls and levels updated:
+> scrapeable: 0.4 -> 0
+> low min: 0.5 -> 0.5
+> medium min: 0.6 -> 0.8
+> high min: 0.7 -> 1.6
+> v high min: 0.8 -> 2
+> huge min: 0.9 -> 2.2
+
 # 29 March 2018
 * Map info popup closes when you click on the map
 * Icons and thumbnail for charts 
