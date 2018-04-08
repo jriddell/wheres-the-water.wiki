@@ -6,6 +6,9 @@ https://docs.google.com/spreadsheets/d/1cpPisIDF2jri94UbrYdbytww5ayoQ6CQIJOarkTi
 Go over his list
 https://drive.google.com/file/d/0B4sntDLfgW_kYk4zQmhjOW95NzlhMVRDSjhPbk5XUjE3R25J/view?usp=sharing
 
+## River Doon
+suggestions in form
+e-mailed advisor 8/4/18
 
 ## North Esk
 * Lyle says: I think the North Esk levels need updated. People now run it at over 3 on the gauge and at I'd suggest it remains scrappy until 0.5 or maybe I'm getting snobby about what I want to paddle 😃
