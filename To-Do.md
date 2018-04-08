@@ -33,18 +33,5 @@ On rainchasers
 http://riverlevels.mobi/SiteDetails/Index/15001
 http://rainchasers.com/river/teviot/b711-riverside-caravan-park
 
-## Clyde
-Robert Craig suggests
-* scrapeable: 0
-* low min: 0.5
-* medium min: 0.7
-* high min: 1.2
-* v high min: 2
-* huge min:2
-
-River advisor Robin not familiar with Clyde calibrations
-
-Paul Crossan to send in more...
-
 ## Code stuff:
 * external check for latest update being up to date
