@@ -14,6 +14,9 @@ https://drive.google.com/file/d/0B4sntDLfgW_kYk4zQmhjOW95NzlhMVRDSjhPbk5XUjE3R25
 ## Avon Lothian
 Low min 0.9
 
+## Avon Glasgowshire
+Robin says: Nearly always empty and no need for 2 gauges  "The 'Lower Avon' gauge gives a better interpretation of The flows, though I might give 1.0-1.2 has high rather than medium.  The island below the Larkhall weir is covered at 1.2."
+
 ## Tweed
 gauge used is Norham which is on the border with England near Berwick https://www.google.co.uk/maps/place/55°43'21.7%22N+2°09'48.1%22W/@55.722692,-2.3034488,11z
 But is marked as being in Peebles.  Different gauge is in Peebles
