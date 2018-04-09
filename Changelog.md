@@ -1,3 +1,6 @@
+## 9 April
+* Add River Doon in Ayrshire, thanks Colin and Martin
+
 ## 8 April
 * Clyde changed to Clyde (Stonebyres) to indicate levels are for that section not falls and levels updated:
 > scrapeable: 0.4 -> 0
