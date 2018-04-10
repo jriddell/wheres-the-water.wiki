@@ -1,5 +1,11 @@
+## 10 April
+* Changed calibrations on Yarrow thanks Mark W
+* Added Ettrick thanks Mark W
+* Changed Cree to Wheeb Bridge gauge thanks Mike H
+* Added Whiteadder Water thanks Jim M
+
 ## 9 April
-* Add River Doon in Ayrshire, thanks Colin and Martin
+* Add River Doon (Lower) in Ayrshire, thanks Colin and Martin
 
 ## 8 April
 * Clyde changed to Clyde (Stonebyres) to indicate levels are for that section not falls and levels updated:
