@@ -1,5 +1,5 @@
 ## 10 April
-* Changed calibrations on Yarrow thanks Mark W
+* Changed calibrations on Yarrow thanks Mark W low: 0.8 -> 0.5, medium: 1.2 -> 0.8, high 1.6 -> 1.0, vhigh 2 -> 1, huge 3 -> 1.3
 * Added Ettrick thanks Mark W
 * Changed Cree to Wheeb Bridge gauge thanks Mike H
 * Added Whiteadder Water thanks Jim M
