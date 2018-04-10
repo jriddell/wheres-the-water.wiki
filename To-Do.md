@@ -35,3 +35,4 @@ http://rainchasers.com/river/teviot/b711-riverside-caravan-park
 
 ## Code stuff:
 * external check for latest update being up to date
+* Check all updates are being recorded, for Clyde it was only 1 every 3 hours while SEPA has every 15 mins
