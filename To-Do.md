@@ -6,10 +6,6 @@ https://docs.google.com/spreadsheets/d/1cpPisIDF2jri94UbrYdbytww5ayoQ6CQIJOarkTi
 Go over his list
 https://drive.google.com/file/d/0B4sntDLfgW_kYk4zQmhjOW95NzlhMVRDSjhPbk5XUjE3R25J/view?usp=sharing
 
-## River Doon
-suggestions in form
-e-mailed advisor 8/4/18
-
 ## North Esk
 * Lyle says: I think the North Esk levels need updated. People now run it at over 3 on the gauge and at I'd suggest it remains scrappy until 0.5 or maybe I'm getting snobby about what I want to paddle 😃
 * Turns out we're using the wrong gauge anyway, Logie Mill is nearer the sea, recalibrate for Inveriscadye http://apps.sepa.org.uk/waterlevels/default.aspx?sd=t&lc=371579
@@ -27,11 +23,6 @@ But is marked as being in Peebles.  Different gauge is in Peebles
 * That's a good plan. The one I use whenever we have a Slalom at Fairnilee is the Peebles one.
 When it's at 0.6 at Peebles, that is where Fairnilee flattens out, bushes are covered and the eddies have all gone. The peaks etc at Fairnilee are usually about 4 hours afterwards.
 Also, there's no other significant addition from other rivers with Ettrick and Teviot joining further downstream.
-
-## Teviot
-On rainchasers
-http://riverlevels.mobi/SiteDetails/Index/15001
-http://rainchasers.com/river/teviot/b711-riverside-caravan-park
 
 ## Code stuff:
 * external check for latest update being up to date
