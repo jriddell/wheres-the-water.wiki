@@ -1,3 +1,6 @@
+## 19 April
+* Switch North Esk (Lower) to Inveriscandye gauge, move old dot to reading for gauge downstream temporarily. (Note North Esk Upper is still the lower gauge.)
+
 ## 12 April
 * Add Teviot
 
