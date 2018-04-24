@@ -1,3 +1,6 @@
+## 24 April
+* Add CC-BY-SA 4.0 licence for data for rivermap compatibility
+
 ## 19 April
 * Switch North Esk (Lower) to Inveriscandye gauge, move old dot to reading for gauge downstream temporarily. (Note North Esk Upper is still the lower gauge.)
 
