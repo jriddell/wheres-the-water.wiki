@@ -1,6 +1,9 @@
 ## River Level Reports
 https://docs.google.com/spreadsheets/d/1cpPisIDF2jri94UbrYdbytww5ayoQ6CQIJOarkTiMN0/edit?usp=sharing
 
+## Kelvin
+Update to use gauge Killermont when we get more calibrations
+
 ## John Ross
 
 Go over his list
