@@ -1,3 +1,7 @@
+## 19 May
+* Switch to OSM
+* North Esk scrape down to 0.15
+
 ## 24 April
 * Add CC-BY-SA 4.0 licence for data for rivermap compatibility
 
