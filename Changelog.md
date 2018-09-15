@@ -1,3 +1,9 @@
+## 15 Sep 2018
+* Added SCA guidebook links
+* Refactored HTML so it's in WheresTheWater.php class
+* UI changes in the map bubble
+* Better QA for when it breaks
+
 ## 19 May
 * Switch to OSM
 * North Esk scrape down to 0.15
