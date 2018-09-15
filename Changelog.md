@@ -3,6 +3,7 @@
 * Refactored HTML so it's in WheresTheWater.php class
 * UI changes in the map bubble
 * Better QA for when it breaks
+* Add Google MyMaps and KML links
 
 ## 19 May
 * Switch to OSM
