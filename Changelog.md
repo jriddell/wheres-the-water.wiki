@@ -1,3 +1,8 @@
+## 21 Sep 2018
+* Added Lower Blackwater back, gauge has new ID, still using same calibrations but who knows if they are right
+* Added grade to map popup
+* Improve layout of map popup again
+
 ## 15 Sep 2018
 * Added SCA guidebook links
 * Refactored HTML so it's in WheresTheWater.php class
