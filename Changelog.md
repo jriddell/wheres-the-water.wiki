@@ -1,5 +1,5 @@
 ## 21 Sep 2018
-* Added Lower Blackwater back, gauge has new ID, still using same calibrations but who knows if they are right
+* Added Blackwater (Garve) in, gauge has new ID, calibrations as discussed with J and K, replaces Lower Blackwater which was removed in March as gauge disappeared
 * Added grade to map popup
 * Improve layout of map popup again
 
