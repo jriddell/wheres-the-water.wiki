@@ -1,3 +1,7 @@
+## 24 Sep 2018
+* chart.php run with own php.ini to allow 64MB of memory as default 32MB was erroring
+* Charts now have end date/time in header
+
 ## 21 Sep 2018
 * Added Blackwater (Garve) in, gauge has new ID, calibrations as discussed with J and K, replaces Lower Blackwater which was removed in March as gauge disappeared
 * Added grade to map popup
