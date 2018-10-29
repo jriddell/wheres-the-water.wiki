@@ -2,6 +2,7 @@
 - Review River Level Report
 - Glasgow Avon to one gauge
 - Add Dee for Derek and ask for more gauges
+- "guidebook borders" e-mail with issues from Janet on guidebook
 
 ## software
 - popup image boxes
