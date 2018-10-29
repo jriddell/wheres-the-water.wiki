@@ -1,3 +1,11 @@
+## Oct 2018
+- Review River Level Report
+- Glasgow Avon to one gauge
+- Add Dee for Derek and ask for more gauges
+
+## software
+- popup image boxes
+
 ## River Level Reports
 https://docs.google.com/spreadsheets/d/1cpPisIDF2jri94UbrYdbytww5ayoQ6CQIJOarkTiMN0/edit?usp=sharing
 
