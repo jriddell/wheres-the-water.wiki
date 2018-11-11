@@ -6,6 +6,7 @@
 * Adjusted Blackwater (Garve) scrape 0.7 -> 0.4, low 0.8 -> 0.5, medium 0.9 -> 0.8, high 1, v high 1.1 -> 1.4, huge 1.2 -> 1.5
 * Adjusted Carron (wester ross) scape 0.5 -> 1.2, low 0.7 -> 1.3, medium 0.9 -> 1.35, high 1.3 -> 1.4, v high 1.5 ->  1.5, huge 1.7 -> 1.55
 * Adjusted Ericht (craighall) scrape 0.8 -> 0.6, low 0.8 -> 0.7
+* Adjusted South Esk scrape scape 0.9 -> 1.2, low 1.0 -> 1.3, medium 1.9 -> 1.35, high 1.4 -> 1.4
 
 
 ## 24 Sep 2018
