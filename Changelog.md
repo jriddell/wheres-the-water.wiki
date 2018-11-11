@@ -2,6 +2,7 @@
 * At suggestion of Robin, Avon (Glasgow) to one section, Scrape 0.5 -> 0.7, Low 0.85 -> 0.6, Medium 1 -> 0.8, high 1.2 -> 1.1.
 * Added new Access links, removed old ones for Thurso
 * Add new river Scar/Scaur water but based on only 1 reading
+* Adjusted North Esk from scrape 0.15 -> 0.14
 
 ## 24 Sep 2018
 * chart.php run with own php.ini to allow 64MB of memory as default 32MB was erroring
