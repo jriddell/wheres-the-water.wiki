@@ -3,6 +3,10 @@
 * Added new Access links, removed old ones for Thurso
 * Add new river Scar/Scaur water but based on only 1 reading
 * Adjusted North Esk from scrape 0.15 -> 0.14
+* Adjusted Blackwater (Garve) scrape 0.7 -> 0.4, low 0.8 -> 0.5, medium 0.9 -> 0.8, high 1, v high 1.1 -> 1.4, huge 1.2 -> 1.5
+* Adjusted Carron (wester ross) scape 0.5 -> 1.2, low 0.7 -> 1.3, medium 0.9 -> 1.35, high 1.3 -> 1.4, v high 1.5 ->  1.5, huge 1.7 -> 1.55
+* Adjusted Ericht (craighall) scrape 0.8 -> 0.6, low 0.8 -> 0.7
+
 
 ## 24 Sep 2018
 * chart.php run with own php.ini to allow 64MB of memory as default 32MB was erroring
