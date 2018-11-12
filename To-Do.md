@@ -4,6 +4,7 @@
 - Add Dee for Derek and ask for more gauges
 - "guidebook borders" e-mail with issues from Janet on guidebook
 - weather data from https://openweathermap.org/current ?
+- note field to sections to show when there's been updates or data is missing or unreliable
 
 ## software
 - popup image boxes
