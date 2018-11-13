@@ -1,3 +1,8 @@
+## 13 Oct 2018
+* Added Avon (Spey) awaiting calibrations
+* Added Dye awaiting calibrations
+* South Esk grade 1/2 -> 2/3(4)
+
 ## 12 Oct 2018
 * Added notes feature
 * Added SEPA gauge names to the links text
