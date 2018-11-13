@@ -1,4 +1,5 @@
 ## 12 Oct 2018
+* Added SEPA gauge names to the links text
 * Add in Ettrick (upper) using calibrations from guidebook and Charles, could do with more calibrations for higher bands
 * Rename Ettrick to Ettrick (gorge) and move section upstream to put in (was at same location as gauge)
 * South Esk (angus) Medium 0.9 -> 1.0 (Jon Harwell recommendation)
