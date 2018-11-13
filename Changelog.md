@@ -1,5 +1,5 @@
 ## 13 Oct 2018
-* Added Avon (Spey) awaiting calibrations
+* Added Avon (Spey) and calibrations from Ellen and Jim
 * Added Dye awaiting calibrations
 * South Esk grade 1/2 -> 2/3(4)
 * Added Dee (Grampian) (Top) with Mar Lodge gauge awaiting calibrations
