@@ -2,6 +2,9 @@
 * Added Avon (Spey) awaiting calibrations
 * Added Dye awaiting calibrations
 * South Esk grade 1/2 -> 2/3(4)
+* Added Dee (Grampian) (Top) with Mar Lodge gauge awaiting calibrations
+* Renamed Dee (Grampian) to Dee (Grampian) Middle and moved section to put in as advised in guidebook
+* Moved Muick section to Muick get in as advised in guide book
 
 ## 12 Oct 2018
 * Added notes feature
