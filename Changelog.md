@@ -4,6 +4,7 @@
 * Add in Ettrick (upper) using calibrations from guidebook and Charles, could do with more calibrations for higher bands
 * Rename Ettrick to Ettrick (gorge) and move section upstream to put in (was at same location as gauge)
 * South Esk (angus) Medium 0.9 -> 1.0 (Jon Harwell recommendation)
+* Add Dee (Drumoak) for Derek the marathon paddler based on 1 calibration
 
 ## 11 Oct 2018
 * At suggestion of Robin, Avon (Glasgow) to one section, Scrape 0.5 -> 0.7, Low 0.85 -> 0.6, Medium 1 -> 0.8, high 1.2 -> 1.1.
