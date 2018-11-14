@@ -1,4 +1,7 @@
-## 13 Oct 2018
+## 14 Nov 2018
+* Added Dye calibrations, thanks Daryn
+
+## 13 Nov 2018
 * Added Avon (Spey) and calibrations from Ellen and Jim
 * Added Dye awaiting calibrations
 * South Esk grade 1/2 -> 2/3(4)
@@ -7,7 +10,7 @@
 * Moved Muick section to Muick get in as advised in guide book
 * Added Deveron awaiting calibrations
 
-## 12 Oct 2018
+## 12 Nov 2018
 * Added notes feature
 * Added SEPA gauge names to the links text
 * Add in Ettrick (upper) using calibrations from guidebook and Charles, could do with more calibrations for higher bands
@@ -16,7 +19,7 @@
 * Add Dee (Drumoak) for Derek the marathon paddler based on 1 calibration
 * Blackwater (garve) more updated calibrations from Thom, Scrape .1, Low .4, Medium .6, High .9, V high 1.1, Huge 1.4 onwards 
 
-## 11 Oct 2018
+## 11 Nov 2018
 * At suggestion of Robin, Avon (Glasgow) to one section, Scrape 0.5 -> 0.7, Low 0.85 -> 0.6, Medium 1 -> 0.8, high 1.2 -> 1.1.
 * Added new Access links, removed old ones for Thurso
 * Add new river Scar/Scaur water but based on only 1 reading
