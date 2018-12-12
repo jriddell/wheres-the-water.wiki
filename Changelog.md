@@ -1,3 +1,6 @@
+## 12 Dec 2018
+* Added Big Water of Fleet from Alex L's calibrations
+
 ## 6 Dec 2018
 * canoescotland.org/httpdocs/sites/all/themes/basestation_open/templates/node.tpl.php now edited to show creation date if URL includes /news/ so access reports are dated
 * Add forecast to simple table view with openweathermap.org service
