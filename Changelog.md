@@ -1,4 +1,4 @@
-##24 Dec 2018
+## 24 Dec 2018
 * Add ability to link to Farson webcams and add in 20 links
 
 ## 12 Dec 2018
