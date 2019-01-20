@@ -1,3 +1,6 @@
+## 20 Jan 2019
+* Lyon Low 0.4 -> 0.5 due to reported scrape at 0.49
+
 ## 24 Dec 2018
 * Add ability to link to Farson webcams and add in 20 links
 
