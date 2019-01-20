@@ -1,5 +1,5 @@
 ## 20 Jan 2019
-* Added Ling with 1 calibration at 0.94 as High
+* Added Ling with 3 calibrations
 * Lyon Low 0.4 -> 0.5 due to reported scrape at 0.49
 
 ## 24 Dec 2018
