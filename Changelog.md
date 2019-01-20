@@ -1,4 +1,5 @@
 ## 20 Jan 2019
+* Add Water Classification from SEPA
 * Add warning when SEPA data is out of date, like it was at Christmas
 * Added Ling with 3 calibrations
 * Added Gairn
