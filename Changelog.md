@@ -1,10 +1,11 @@
 ## 20 Jan 2019
+* Added Ling with 3 calibrations
+* Added Gairn
 * Nith: Low was at 0.65, now 0.45
 * Nesk was: Huge > 0.95, Very High 0.7 - 0.95, High 0.5 - 0.7, Medium 0.4 - 0.5, Low 0.3 - 0.4, Scrapeable 0.14 - 0.3, Empty < 0.14
 * Nesk is: Huge > 0.95, Very High 0.7 - 0.95, High 0.4 - 0.7, Medium 0.3 - 0.4, Low 0.22 - 0.3, Scrapeable 0.14 - 0.22, Empty < 0.14
 * Inver was: Huge > 1.5, Very High 1.3 - 1.5, High 1.2 - 1.3, Medium 1 - 1.2, Low 0.8 - 1, Scrapeable 0.6 - 0.8, Empty < 0.6
 * Invest now: Huge > 1.3, Very High 1.0 - 1.3, High 0.9 - 1.0, Medium 0.85 - 0.9, Low 0.8 - 0.85, Scrapeable 0.6 - 0.8, Empty < 0.6
-* Added Ling with 3 calibrations
 * Lyon Low 0.4 -> 0.5 due to reported scrape at 0.49
 
 ## 24 Dec 2018
