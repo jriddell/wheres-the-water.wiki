@@ -3,6 +3,7 @@
 * Added Kinnel with calibrations from SCA WW Guidebook
 * Updated Ayr medium 0.8 -> 1.3, high 1 -> 1.6, v.high 1.3 -> 2.0, huge 1.6 -> 2.5, and Grade 2/3(4) -> 2(3/4)
 * Updated Girvan scrape 0.4 -> 0.6, low 0.5 -> 0.75, medium 0.7 -> 1.2, high 1 -> 1.5, v.high 1.2 -> 1.8, huge 1.5 -> 2.0
+* Maps for Ayr and Girvan
 
 ## 20 Jan 2019
 * Add thumbs for webcams
