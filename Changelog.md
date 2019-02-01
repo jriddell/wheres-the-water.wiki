@@ -1,5 +1,5 @@
 ## 27 Jan
-* Show old data when SEPA is giving reading over 24 hours old, both Javascript and PHP implemented
+* Show "old data" when SEPA is giving reading over 24 hours old, both Javascript and PHP implemented
 
 ## 26 Jan
 * Added Urr Water with calibrations from SCA WW Guidebook
