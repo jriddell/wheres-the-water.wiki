@@ -1,3 +1,6 @@
+## 31 March
+* Add Deveron calibrations from Deveron CC chat
+
 ## 27 Jan
 * Show "old data" when SEPA is giving reading over 24 hours old, both Javascript and PHP implemented
 
