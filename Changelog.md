@@ -1,3 +1,8 @@
+## 13 April 2019
+* Show some links on mobile and some on desktop
+* Add put in and get out to data but not UI, request of Tim from rivermap.ch so we can use his graphs
+* Update Leny Scrape 0.5 → 0.5, low 0.7 → 0.7, medium 1.2 → 1.0, high 1.5 → 1.3, vhigh 1.8 → 1.6, huge 2.3 → 2.0
+
 ## 31 March
 * Add Deveron calibrations from Deveron CC chat
 
