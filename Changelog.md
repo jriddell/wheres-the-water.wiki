@@ -4,6 +4,7 @@
 * Update Leny Scrape 0.5 → 0.5, low 0.7 → 0.7, medium 1.2 → 1.0, high 1.5 → 1.3, vhigh 1.8 → 1.6, huge 2.3 → 2.0
 * Split Water of Minnoch to (Middle): Scrape 0.4 → 1.0, low 0.5 → 1.3, medium 0.7 → 1.5, high 0.8 → 1.8, vhigh 1 → 2.0, huge 1.4 → 2.5
 * Split Water of Minnoch to (Lower): Scrape 0.4 → 0.7, low 0.5 → 0.8, medium 0.7 → 1.5, high 0.8 → 1.8, vhigh 1 → 2.0, huge 1.4 → 2.5
+* Fix weather forecast to work in BST times
 
 ## 31 March
 * Add Deveron calibrations from Deveron CC chat
