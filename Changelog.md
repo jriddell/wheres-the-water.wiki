@@ -1,3 +1,6 @@
+## 15 April 2019
+* Add Almond (Perthshire) without calibrations
+
 ## 13 April 2019
 * Show some links on mobile and some on desktop
 * Add put in and get out to data but not UI, request of Tim from rivermap.ch so we can use his graphs
