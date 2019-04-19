@@ -1,11 +1,12 @@
 ## 19 April 2019
-Tarff new calibrations from guidebook and Jack
-* Scrape 0.4 → 0.8
-* Low 0.5 → 0.9
-* Medium 0.7 → 1.1
-* High 0.8 → 1.2
-* Very High 1 → 1.4
-* Huge 1.4 →  1.6
+* Add Moriston gauge without calibrations
+* Tarff new calibrations from guidebook and Jack
+** Scrape 0.4 → 0.8
+** Low 0.5 → 0.9
+** Medium 0.7 → 1.1
+** High 0.8 → 1.2
+** Very High 1 → 1.4
+** Huge 1.4 →  1.6
 
 ## 15 April 2019
 * Add Almond (Perthshire) without calibrations
