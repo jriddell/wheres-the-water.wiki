@@ -1,3 +1,6 @@
+## 27 April 2019
+* Fix Doon: it's for Doon Lower so set grade to 2 (was 3) and remove UKRGB link which is to Upper Doon
+
 ## 26 April 2019
 * Add Tummel (Bottom) with 1 calibration point
 
