@@ -1,3 +1,6 @@
+## 2 May 2019
+* Add links to RiverZone graphs, thanks Tim and Sergey! Some gauges are missing from their database.  Uses cm instead of m. But nearly ready to turn off our graphs I feel.
+
 ## 27 April 2019
 * Fix Doon: it's for Doon Lower so set grade to 2 (was 3) and remove UKRGB link which is to Upper Doon
 
