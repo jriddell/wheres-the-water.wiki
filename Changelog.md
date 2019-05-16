@@ -1,3 +1,7 @@
+## 16 May 2019
+* Add other RiverZone graphs
+* Add some calibrations for Moriston based on local observation and guesswork for higher ones
+
 ## 2 May 2019
 * Add links to RiverZone graphs, thanks Tim and Sergey! Some gauges are missing from their database.  Uses cm instead of m. But nearly ready to turn off our graphs I feel.
 
