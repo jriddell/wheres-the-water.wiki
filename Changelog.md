@@ -3,6 +3,7 @@
 * Add second Findhorn Middle section with new Logie Bridge gauge
 * Add Dee Balmoral (but another Dee one disappeared on map?!)
 * Add Garry Perthshire
+* Add map for Easter Ross Carron
 
 ## 16 May 2019
 * Add other RiverZone graphs
