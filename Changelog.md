@@ -1,3 +1,9 @@
+##18 Nov 2019
+* Move Findhorn gauges to their respective get ins
+* Add second Findhorn Middle section with new Logie Bridge gauge
+* Add Dee Balmoral (but another Dee one disappeared on map?!)
+* Add Garry Perthshire
+
 ## 16 May 2019
 * Add other RiverZone graphs
 * Add some calibrations for Moriston based on local observation and guesswork for higher ones
