@@ -5,6 +5,7 @@
 * Update North Esk Low 0.22 -> 0.24, High 0.4 -> 0.5
 * Nith medium 0.9 -> 1.0
 * Avon Lanarkshire grade 3(5) -> 3(4)
+* Ericht huge 0.7 now 0.8
 
 
 ##18 Nov 2019
