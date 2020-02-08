@@ -7,6 +7,7 @@
 * Avon Lanarkshire grade 3(5) -> 3(4)
 * Ericht huge 0.7 now 0.8
 * Whiteadder low was 0.4 now 0.3
+* Allan Water low was 1.0 now 0.9
 
 
 ##18 Nov 2019
