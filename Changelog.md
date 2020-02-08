@@ -10,6 +10,7 @@
 * Allan Water low was 1.0 now 0.9
 * Inver changed scrape to 0.6→0.5, low 0.8→0.6,medium 0.85→0.65
 * Gryfe Low changed 0.4→0.45 Feb 2020
+* Blackwater Perthshire Low 0.8→0.85 Feb 2020.
 
 ## 18 Nov 2019
 * Move Findhorn gauges to their respective get ins
