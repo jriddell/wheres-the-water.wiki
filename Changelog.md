@@ -1,3 +1,12 @@
+## Feb 2020
+
+* rewrite of cron update job in Ruby to hopefully be more reliable
+* send me Telegram notifications when river readings are not updated
+* Update North Esk Low 0.22 -> 0.24, High 0.4 -> 0.5
+* Nith medium 0.9 -> 1.0
+* Avon Lanarkshire grade 3(5) -> 3(4)
+
+
 ##18 Nov 2019
 * Move Findhorn gauges to their respective get ins
 * Add second Findhorn Middle section with new Logie Bridge gauge
