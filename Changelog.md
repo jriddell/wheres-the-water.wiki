@@ -8,9 +8,9 @@
 * Ericht huge 0.7 now 0.8
 * Whiteadder low was 0.4 now 0.3
 * Allan Water low was 1.0 now 0.9
+* Inver changed scrape to 0.6→0.5, low 0.8→0.6,medium 0.85→0.65
 
-
-##18 Nov 2019
+## 18 Nov 2019
 * Move Findhorn gauges to their respective get ins
 * Add second Findhorn Middle section with new Logie Bridge gauge
 * Add Dee Balmoral (but another Dee one disappeared on map?!)
