@@ -1,3 +1,6 @@
+## 17 Feb 2020
+* Added West Water, thanks Sam L
+
 ## Feb 2020
 
 * rewrite of cron update job in Ruby to hopefully be more reliable
