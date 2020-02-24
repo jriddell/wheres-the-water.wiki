@@ -1,3 +1,7 @@
+## 24 Feb 2020
+* Added Scheduled Sections
+* Added Dee Mar Lodge gauge, thanks Graham K
+
 ## 17 Feb 2020
 * Added West Water, thanks Sam L
 
