@@ -1,3 +1,6 @@
+## 1 March 2020
+* Added Tweed (fairnilee) and (makerstoun) calibrations
+
 ## 24 Feb 2020
 * Added Scheduled Sections
 * Added Dee Mar Lodge gauge, thanks Graham K
