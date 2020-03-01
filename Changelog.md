@@ -1,5 +1,6 @@
 ## 1 March 2020
 * Added Tweed (fairnilee) and (makerstoun) calibrations
+* Change Dee (Grampian) (middle) to suggestions from Graeme
 
 ## 24 Feb 2020
 * Added Scheduled Sections
