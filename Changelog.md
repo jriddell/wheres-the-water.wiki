@@ -3,6 +3,7 @@
 * Change Dee (Grampian) (middle) to suggestions from Graeme
 * Rename Dee (Drumoak) to Dee (Grampian) (Drumoak)
 * Added North Esk (Lothian) uncalibrated
+* Added Water of Leith (uncalibrated)
 
 ## 24 Feb 2020
 * Added Scheduled Sections
