@@ -1,5 +1,5 @@
 ## 8 March 2020
-* Ettrick (gorge) Low is 0.75 → 0.8
+* Ettrick (gorge) Low 0.75 → 0.8
 
 ## 1 March 2020
 * Added Tweed (fairnilee) and (makerstoun) calibrations
