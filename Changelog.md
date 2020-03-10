@@ -1,5 +1,6 @@
 ## 9 March 2020
 * Added Divie from RiverApp calibrations
+* Added Liddel from RiverApp calibrations
 
 ## 8 March 2020
 * Ettrick (gorge) Low 0.75 → 0.8
