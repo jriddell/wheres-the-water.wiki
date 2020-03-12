@@ -1,3 +1,13 @@
+## 12 March 2020
+* Dee (Upper) now Polholick gauge at gauge site with calibratiosn from Graeme K
+* Dee (Top) still Mar Lodge at gauge site
+* Dee (Middle) at Potarch using Woodend gauge calibrated
+* Dee (Grampian) (Drumoak) now using Park gauge uncalibrated
+* Dee (Grampian) (Garthdee) now using Garthdee gauge, calibrated with the 1 calibration from Derek M
+* Don (Middle) with Alford gauge at Alford, asked Donside CC for calibrations
+* Don (Upper) at Culfork with calibrations from Graeme K
+* Don now Don (Lower) using Parkhill gauge, same calibrations but they are different from guidebook
+
 ## 10 March 2020
 * Added Annan from RiverApp calibration, used lower gauge
 
