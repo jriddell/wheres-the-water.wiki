@@ -1,3 +1,6 @@
+## 4 April 2020
+* Water of Leith added calibrations from whitewater.guide (Brendan Shaw?) using Murrayfield gauge
+
 ## 12 March 2020
 * Dee (Upper) now Polholick gauge at gauge site with calibratiosn from Graeme K
 * Dee (Top) still Mar Lodge at gauge site
