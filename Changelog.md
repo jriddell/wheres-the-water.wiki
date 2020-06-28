@@ -1,3 +1,6 @@
+## 28 June 2020
+* Moved Yarrow to be at put in and changed scrape 0.4 → 0.35 based on visit
+
 ## 4 April 2020
 * Water of Leith added calibrations from whitewater.guide (Brendan Shaw?) using Murrayfield gauge
 
