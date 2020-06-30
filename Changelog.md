@@ -1,3 +1,6 @@
+## 30 June 2020
+* Added Kirk Burn, calibrations from Calum P
+
 ## 28 June 2020
 * Moved Yarrow to be at put in and changed scrape 0.4 → 0.35 based on visit
 * Tweed (Fairnilee) medium 0.5 → 0.4 based on visit
