@@ -1,3 +1,7 @@
+## 2 July 2020
+* Added Annan calibrations based on observation
+* Added Evan Water calibrations based on multiple observations
+
 ## 30 June 2020
 * Added Kirk Burn, calibrations from Calum P
 
