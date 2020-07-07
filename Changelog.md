@@ -1,3 +1,6 @@
+## 7 July 2020
+* Deleted section Findhorn (Middle) (New Gauge)  The gauge has disappeared
+
 ## 2 July 2020
 * Added Annan calibrations based on observation
 * Added Evan Water calibrations based on multiple observations
