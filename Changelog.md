@@ -1,3 +1,6 @@
+## 2 Aug 2020
+* Added constant section Meig Lower
+
 ## 7 July 2020
 * Deleted section Findhorn (Middle) (New Gauge)  The gauge (Logie Bridge) has disappeared
 
