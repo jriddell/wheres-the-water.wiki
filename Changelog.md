@@ -1,5 +1,7 @@
 ## 25 August 2020
 * Jack Watt new calibrations, Don (lower) Parkhill  0→0, 1→0.4, 1.4→1, 1.8→1.7, 2→2, 2.4→3
+* Removed Don (upper) Culfork at suggestion of Jack Watt.  Was Huge	> 1.2, Very High	1.1 - 1.2, High	1.0 - 1.1, Medium	0.9 - 1.0, Low	0.8 - 0.9, Scrapeable	0.7 - 0.8, Empty	< 0.7
+* Don (middle) Don@Alford updated, to be completed, thanks Jack Watt
 
 ## 2 Aug 2020
 * Added constant section Meig Lower
