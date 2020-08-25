@@ -1,3 +1,6 @@
+## 25 August 2020
+* Jack Watt new calibrations, Don (lower) Parkhill  0→0   1→0.4   1.4→1  1.8→1.7   2→2   2.4→3
+
 ## 2 Aug 2020
 * Added constant section Meig Lower
 * Added Shin without calibrations
