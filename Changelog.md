@@ -1,6 +1,7 @@
 ## 11 March 2020
-* Water of Leith: moved section to match gauge at Murrayfield.
-* Water of Leith: Low → 0.6, Medium → 0.75 (based on observation)
+* Water of Leith: moved section to match gauge at Murrayfield renamed Water of Leith (Lower)
+* Added Water of Leith (Upper) with Colinton gauge and calibrations from Charles (thanks!)
+* I suspect (based on observation) that WoL Lower is calibrated to make water seem lower than it is but more readings needed.
 
 ## 25 August 2020
 * Jack Watt new calibrations, Don (lower) Parkhill  0→0, 1→0.4, 1.4→1, 1.8→1.7, 2→2, 2.4→3
