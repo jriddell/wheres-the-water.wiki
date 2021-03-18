@@ -1,3 +1,7 @@
+## 16 March 2020
+* Add dam release dates and FoL
+* Link to scottishwwguide google calendar made by me and JHawkins for dam release dates
+
 ## 11 March 2020
 * Water of Leith: moved section to match gauge at Murrayfield renamed Water of Leith (Lower)
 * Added Water of Leith (Upper) with Colinton gauge and calibrations from Charles (thanks!)
