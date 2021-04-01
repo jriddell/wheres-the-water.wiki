@@ -1,8 +1,11 @@
-## 16 March 2020
+## 1 April 2021
+* Added Dee (Middle) for Woodend calibrations from Stuart, thanks!
+
+## 16 March 2021
 * Add dam release dates and FoL
 * Link to scottishwwguide google calendar made by me and JHawkins for dam release dates
 
-## 11 March 2020
+## 11 March 2021
 * Water of Leith: moved section to match gauge at Murrayfield renamed Water of Leith (Lower)
 * Added Water of Leith (Upper) with Colinton gauge and calibrations from Charles (thanks!)
 * I suspect (based on observation) that WoL Lower is calibrated to make water seem lower than it is but more readings needed.
