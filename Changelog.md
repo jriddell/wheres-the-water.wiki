@@ -1,3 +1,6 @@
+## 21 May 2021
+* Scheduled dates: added key to bubble and made it show only dates in the future in the list
+
 ## 1 April 2021
 * Added Dee (Middle) for Woodend calibrations from Stuart, thanks!
 
