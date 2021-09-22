@@ -1,3 +1,6 @@
+## 22 September 2021
+* Teith scrape 0 → 0.5, low 0.5 → 0.6 after discussions with dsoutdoor and report from Nick
+
 ## 21 May 2021
 * Scheduled dates: added key to bubble and made it show only dates in the future in the list
 
