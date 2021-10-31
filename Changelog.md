@@ -1,3 +1,12 @@
+## 31 Oct 2021
+* Scouted Lugar and Nether and updated Note for it
+* whitewater.guide got a submission for Upper Meig "Put in is at gr298.551. egress at 343649 track to river from layby. River is grade 2 apart from one grade 3+ 0n right bend just downstream from road bridge. 0.55 scrape, 0.65 low Can also start at GR 260.507 inverchoran bridge grade 1/2 0.7 needed" so I updated the gauge scrape 0 → 0.55, low 0.5 → 0.65, medium 0.6 → 0.7
+* whitewater.guide Averon of Alness "Paddled Alness yesterday. 0.9 is medium level. Previously done it at 0.7 which was bottom.of Low level" so Low 0.8 → 0.7, medium 1.1 → 0.9
+* New calibrations for Cuileig (upper) from Duncan Stewart scrape 1.22 → 1.1, low 1.25 → 1.2, medium 1.27 → 1.3, high 1.28 → 1.6, vhigh 1.3 → 1.8,huge 1.32 → 1.9
+* Added Carron (Easter Ross) (Upper) at request of Duncan but did he mean a new Top section?
+* Added Abhainn Deabhag at request of Duncan, gauge is downstream after join with Affric but Affric is usually dry so it has some relevance
+* Added Coilte at request of Duncan, thanks!
+
 ## 22 September 2021
 * Teith scrape 0 → 0.5, low 0.5 → 0.6 after discussions with dsoutdoor and report from Nick
 
