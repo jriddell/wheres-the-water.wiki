@@ -13,7 +13,7 @@
 * whitewater.guide Averon of Alness "Paddled Alness yesterday. 0.9 is medium level. Previously done it at 0.7 which was bottom.of Low level" so Low 0.8 → 0.7, medium 1.1 → 0.9
 * New calibrations for Cuileig (upper) from Duncan Stewart scrape 1.22 → 1.1, low 1.25 → 1.2, medium 1.27 → 1.3, high 1.28 → 1.6, vhigh 1.3 → 1.8,huge 1.32 → 1.9
 * Added Abhainn Deabhag at request of Duncan, gauge is downstream after join with Affric but Affric is usually dry so it has some relevance
-* Added Coilte at request of Duncan, thanks!
+* Added Coiltie at request of Duncan, thanks!
 * Added Clyde at Elvenfoot using Abington gauge, thanks Janet
 
 ## 22 September 2021
