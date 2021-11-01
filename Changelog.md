@@ -5,6 +5,7 @@
 * Webcam for falls of shin
 * Add section on the Earn at Comrie, needs calibrations
 * Add calibrations for Almond (Perthshire) using Newton Bridge gauge based on three submissions 0.38 scrape, 0.8 high, 1.5 vhigh. Thanks babs and Jenny
+* Tully was described as "too high for my group" at 1.5 which is the start of the High level. But discussions with Stuart and Fraser G I decided to leave it as it's a big river and plenty more space to go higher.
 
 ## 31 Oct 2021
 * Scouted Lugar and Nether and updated Note for it
