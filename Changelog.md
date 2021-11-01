@@ -1,3 +1,6 @@
+## 1 Nov 2021
+* Update No Known Dates dot image to not confuse with no calibrations one
+
 ## 31 Oct 2021
 * Scouted Lugar and Nether and updated Note for it
 * whitewater.guide got a submission for Upper Meig "Put in is at gr298.551. egress at 343649 track to river from layby. River is grade 2 apart from one grade 3+ 0n right bend just downstream from road bridge. 0.55 scrape, 0.65 low Can also start at GR 260.507 inverchoran bridge grade 1/2 0.7 needed" so I updated the gauge scrape 0 → 0.55, low 0.5 → 0.65, medium 0.6 → 0.7
