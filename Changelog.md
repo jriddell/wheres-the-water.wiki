@@ -8,6 +8,7 @@
 * Tully was described as "too high for my group" at 1.5 which is the start of the High level. But discussions with Stuart and Fraser G I decided to leave it as it's a big river and plenty more space to go higher.
 * Ettrick (Upper) Medium 1.1 → 0.9, thanks charles
 * Clyde (Stonebytes) Scrape 0 → 0.31
+* Added Clyde (Sills of Clyde) section, thanks Janet
 
 ## 31 Oct 2021
 * Scouted Lugar and Nether and updated Note for it
