@@ -2,6 +2,7 @@
 * Update No Known Dates dot image to not confuse with no calibrations one
 * Added Carron (Easter Ross) (Top) at request of Duncan which is not in SCA guidebook but is in UKRGB as Alladale.
 * Added calibrations for Lugar Water based on me seeing it at 1.0 (high but it did look really high) and Jim seeing it at 1.65 as very high.  Needs more calibrations.
+* Webcam for falls of shin
 
 ## 31 Oct 2021
 * Scouted Lugar and Nether and updated Note for it
