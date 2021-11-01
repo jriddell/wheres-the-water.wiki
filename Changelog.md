@@ -6,6 +6,7 @@
 * Added Carron (Easter Ross) (Upper) at request of Duncan but did he mean a new Top section?
 * Added Abhainn Deabhag at request of Duncan, gauge is downstream after join with Affric but Affric is usually dry so it has some relevance
 * Added Coilte at request of Duncan, thanks!
+* Added Clyde at Elvenfoot using Abington gauge, thanks Janet
 
 ## 22 September 2021
 * Teith scrape 0 → 0.5, low 0.5 → 0.6 after discussions with dsoutdoor and report from Nick
