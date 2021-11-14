@@ -1,3 +1,6 @@
+## 14 November 2021
+* SEPA "delays in reporting data" means last few entries are all marked as 0 so twiddled GrabSepaRiverReadings code to deal with that
+
 ## 1 Nov 2021
 * Update No Known Dates dot image to not confuse with no calibrations one
 * Added Carron (Easter Ross) (Top) at request of Duncan which is not in SCA guidebook but is in UKRGB as Alladale.
