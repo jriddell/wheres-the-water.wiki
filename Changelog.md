@@ -1,3 +1,6 @@
+## 22 November 2021
+* Added experimental Etive gauge based on Victoria Bridge gauge on Linne nam Beathach which is a different catchment.  Marked experimental.  Thanks Calum!
+
 ## 14 November 2021
 * SEPA "delays in reporting data" means last few entries are all marked as 0 so twiddled GrabSepaRiverReadings code to deal with that
 
