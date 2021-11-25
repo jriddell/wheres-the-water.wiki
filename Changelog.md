@@ -1,5 +1,14 @@
 ## 22 November 2021
 * Added experimental Etive gauge based on Victoria Bridge gauge on Linne nam Beathach which is a different catchment.  Marked experimental.  Thanks Calum!
+```
+"empty" the level most of the summer when you can scrape down the drops but have to walk between them. Not really gradable (bum shuffle/bit of a giggle) 
+"scrape" is when it is just possible to get between rapids but you might have to push yourself over rocks. Grade 3/4
+"low" is when the rock in the middle of the 2nd step of triple is fully dry with no water washing over it. Grade 3/4
+"medium" is when the rock in the middle of the 2nd step of triple has water washing over it (but might still be visible if it is the lower end of medium). Grade 4 (4+)
+"high" is when you can run right angle in a straight line over the main rock slab above the fall but still hit a bit of rock (not just when you can cut the corner on the dog leg or take the right hand "chicken shoot"). Grade 4/5
+"very high" is when the 2nd step of triple no longer is a drop and right angle has lots of water going over the slab. Grade 5
+"huge" triple is really just a big wave chain into the 3rd step... Grade 5+
+```
 
 ## 14 November 2021
 * SEPA "delays in reporting data" means last few entries are all marked as 0 so twiddled GrabSepaRiverReadings code to deal with that
