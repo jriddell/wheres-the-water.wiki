@@ -1,3 +1,6 @@
+## 9 Dec 2021
+* Show part of URL for access issue to make it more obvious
+
 ## 22 November 2021
 * Added experimental Etive gauge based on Victoria Bridge gauge on Linne nam Beathach which is a different catchment.  Marked experimental.  Thanks Calum!
 ```
