@@ -1,3 +1,13 @@
+## 1 April 2022
+Remove Coiltie due to removal of gauge, calibrations were:
+Scrape: 1
+Low:1.2
+Medium:1.4
+High:1.6
+Very High:1.8
+Huge:2.0
+
+
 ## 31 Jan 2022
 * Add Bridge of Allan webcam from Farson on Allan Water
 
