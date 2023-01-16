@@ -1,3 +1,6 @@
+# 16 Jan 2023
+Changed Medium on Evan to be 0.8 (was 0.75)
+
 ## 1 April 2022
 Remove Coiltie due to removal of gauge, calibrations were:
 Scrape: 1
