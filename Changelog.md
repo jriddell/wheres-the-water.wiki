@@ -1,6 +1,6 @@
 # 17 Jan 2023
 * Add uncalibrated White Cart Water
-* Added Falls of Lora dates for the year
+* Added Falls of Lora and Soleway Bore dates for the year
 
 # 16 Jan 2023
 Changed Medium on Evan to be 0.8 (was 0.75)
