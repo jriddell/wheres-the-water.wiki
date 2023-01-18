@@ -1,5 +1,6 @@
 # 17 Jan 2023
 * Add uncalibrated White Cart Water
+* Added calibrated White Cart Water Linn Park Falls (thanks Douggie)
 * Added Falls of Lora and Soleway Bore dates for the year
 * TODO ww google calendar, sync up access
 
