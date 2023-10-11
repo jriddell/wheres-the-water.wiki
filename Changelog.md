@@ -1,3 +1,6 @@
+# 10 Oct 2023
+* West water update from Alex Crossland was 0.6 → 0.75 → 1.0 → 1.3 → 1.3 → 1.3 is now 0.6 → 0.75 → 1.0 → 1.1 → 1.2 → 1.3
+
 # 17 Jan 2023
 * Add uncalibrated White Cart Water
 * Added calibrated White Cart Water Linn Park Falls (thanks Douggie)
