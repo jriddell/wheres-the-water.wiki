@@ -1,3 +1,6 @@
+# 26 Oct 2023
+* Removed Shin section as gauge no longer exists
+
 # 10 Oct 2023
 * West water update from Alex Crossland was 0.6 → 0.75 → 1.0 → 1.3 → 1.3 → 1.3 is now 0.6 → 0.75 → 1.0 → 1.1 → 1.2 → 1.3
 * Added uncalibrated North Esk (Upper) (Invermark gauge) at suggestion of Alex, it's on the Water of Mark which is upstream of North Esk Upper and there is a confluence with Water of Lee but his graphs suggest its more accurate as it is closer.
