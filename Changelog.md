@@ -1,3 +1,9 @@
+# 23 Dec 2023
+* Add North Esk (Middle) to Angus Nesk with Waterside Perth gauge (at Tarfside) below Tarf which joins half way down with calibrations from Alex Crossland 0.6 → 0.7 → 0.8 → 1.1 → 1.4 → 1.6
+* I did not add North Esk (Middle) to Angus Nesk using Invermark guage which is upstream and might be more accurate for first half he suggested "Low 0.9-1.1m; Med -1.4m; High -1.6m; VH -1.8m" (unclear what that means)
+* North Esk (Upper) Invermark was high 1.4 → vhigh 1.6 → huge 1.8 now scrape 0.7, low 0.9m, Med 1.1m, High 1.4m, VH -1.7m, huge 1.8 thanks Alex
+* Dropped North Esk (Upper) Inveriscandye was 0.3→0.35→1.0→1.3→1.5→1.9 as gauge is far downstream
+
 # 26 Oct 2023
 * Removed Shin section as gauge no longer exists
 
