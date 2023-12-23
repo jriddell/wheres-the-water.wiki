@@ -3,7 +3,7 @@
 * I did not add North Esk (Middle) to Angus Nesk using Invermark guage which is upstream and might be more accurate for first half he suggested 0.6→0.7→0.9→1.1→1.4→1.7
 * North Esk (Upper) Invermark was high 1.4 → vhigh 1.6 → huge 1.8 now scrape 0.7, low 0.9m, Med 1.1m, High 1.4m, VH -1.7m, huge 1.8 thanks Alex
 * Dropped North Esk (Upper) Inveriscandye was 0.3→0.35→1.0→1.3→1.5→1.9 as gauge is far downstream
-** TODO Jenny N suggests changing Perth Garry and adding a section above Killiecrankie
+* Added Garry (Perthshire) (Calvine) section but uncalibrated as it's new water flows and nobody sent in calibrations
 
 
 # 26 Oct 2023
