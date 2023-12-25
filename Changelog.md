@@ -7,6 +7,7 @@
 * Moved Blackwater (Garve) to middle section which is above the loch which is where the gauge is.  Suggested by Peter.
 * Added new Findhorn (Gorge) section with Logie Bridge gauge which is closer but uncalibrated.
 * Freshie Scrape 0.4 → 0.65, Low 0.6 → 0.7, thanks Matthew
+* Evan High 1.0→1.2, VHigh 1.1→1.3, Huge 1.2→1.4
 
 # 26 Oct 2023
 * Removed Shin section as gauge no longer exists
