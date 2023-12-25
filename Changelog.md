@@ -5,6 +5,7 @@
 * Dropped North Esk (Upper) Inveriscandye was 0.3→0.35→1.0→1.3→1.5→1.9 as gauge is far downstream
 * Added Garry (Perthshire) (Calvine) section but uncalibrated as it's new water flows and nobody sent in calibrations
 * Moved Blackwater (Garve) to middle section which is above the loch which is where the gauge is.  Suggested by Peter.
+* Added new Findhorn (Gorge) section with Logie Bridge gauge which is closer but uncalibrated.
 
 # 26 Oct 2023
 * Removed Shin section as gauge no longer exists
