@@ -6,7 +6,7 @@
 * Added Garry (Perthshire) (Calvine) section but uncalibrated as it's new water flows and nobody sent in calibrations
 * Moved Blackwater (Garve) to middle section which is above the loch which is where the gauge is.  Suggested by Peter.
 * Added new Findhorn (Gorge) section with Logie Bridge gauge which is closer but uncalibrated.
-* Freschie Scrape 0.4 → 0.6, Low 0.6 → 0.7, thanks Matthew
+* Freshie Scrape 0.4 → 0.6, Low 0.6 → 0.7, thanks Matthew
 
 # 26 Oct 2023
 * Removed Shin section as gauge no longer exists
