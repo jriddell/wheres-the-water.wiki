@@ -4,6 +4,7 @@
 * North Esk (Upper) Invermark was high 1.4 → vhigh 1.6 → huge 1.8 now scrape 0.7, low 0.9m, Med 1.1m, High 1.4m, VH -1.7m, huge 1.8 thanks Alex
 * Dropped North Esk (Upper) Inveriscandye was 0.3→0.35→1.0→1.3→1.5→1.9 as gauge is far downstream
 * Added Garry (Perthshire) (Calvine) section but uncalibrated as it's new water flows and nobody sent in calibrations
+* Garry (Perthshire) main at Killiecrankie, changed put in and get out to be above and below. Changed calibration to 0.3→0.6→1.1→1.4→1.6→1.8
 * Moved Blackwater (Garve) to middle section which is above the loch which is where the gauge is.  Suggested by Peter.
 * Added new Findhorn (Gorge) section with Logie Bridge gauge which is closer but uncalibrated.
 * Freshie Scrape 0.4 → 0.65, Low 0.6 → 0.7, thanks Matthew
