@@ -1,3 +1,7 @@
+# 05 Jan 2023
+* Added Blackwater (Garve) (Upper) thanks to Peter with low/med 1.2 and med/high 1.5. More calibrations needed.
+* Added Gala with no calibrtaions but a note that my 0.7 is high which I saw from the train
+
 # 23 Dec 2023
 * Add North Esk (Middle) to Angus Nesk with Waterside Perth gauge (at Tarfside) below Tarf which joins half way down with calibrations from Alex Crossland 0.6 → 0.7 → 0.8 → 1.1 → 1.4 → 1.6
 * I did not add North Esk (Middle) to Angus Nesk using Invermark guage which is upstream and might be more accurate for first half he suggested 0.6→0.7→0.9→1.1→1.4→1.7
