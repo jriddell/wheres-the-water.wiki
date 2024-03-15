@@ -1,3 +1,6 @@
+## More gauges
+- Can anything from https://map.rivertrack.org/ be added?  Small gauges made by a guy
+
 ## Oct 2018
 - Review River Level Report
 - Glasgow Avon to one gauge
