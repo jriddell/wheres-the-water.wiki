@@ -1,5 +1,6 @@
 ## More gauges
 - Can anything from https://map.rivertrack.org/ be added?  Small gauges made by a guy
+- Similar in Wales https://rivers.evoapps.cloud/ogwen
 
 ## Oct 2018
 - Review River Level Report
