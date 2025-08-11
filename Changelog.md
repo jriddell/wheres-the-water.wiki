@@ -1,3 +1,6 @@
+# 11 Aug 2025
+* Added Lyon (Upper) for top section, no calibrations yet but should be easy as it's all dam release
+
 # 05 Jan 2023
 * Added Blackwater (Garve) (Upper) thanks to Peter with low/med 1.2 and med/high 1.5. More calibrations needed.
 * Added Gala with no calibrations but a note that my 0.7 is high which I saw from the train
