@@ -1,3 +1,6 @@
+# 05 Dec 2025
+* Inver medium 0.65 -> 0.75 suggestion of Duncan Stewart
+
 # 11 Aug 2025
 * Added Lyon (Upper) for top section, no calibrations yet but should be easy as it's all dam release
 
