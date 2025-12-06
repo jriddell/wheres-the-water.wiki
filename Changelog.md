@@ -1,3 +1,6 @@
+# 06 Dec 2025
+Cree was 0.6→0.8→0.9→1.0→1.1→1.2 now 0.6→0.9→1.0→1.2→1.3→1.4
+
 # 05 Dec 2025
 * Inver medium 0.65 -> 0.75 suggestion of Duncan Stewart
 
