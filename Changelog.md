@@ -1,3 +1,8 @@
+# 01 Feb 2026
+*Added Stonyford gauge, a second for for West Water, seems to have appeared on SEPA although not with a river name.  Calibrated for Low and Medium only.  Thanks Alex.
+*Added note for collapsed bridge on North Esk (Lower)
+
+
 # 06 Dec 2025
 Cree was 0.6→0.8→0.9→1.0→1.1→1.2 now 0.6→0.9→1.0→1.2→1.3→1.4
 
