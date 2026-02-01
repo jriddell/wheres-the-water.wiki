@@ -1,6 +1,6 @@
 # 01 Feb 2026
-*Added Stonyford gauge, a second for for West Water, seems to have appeared on SEPA although not with a river name.  Calibrated for Low and Medium only.  Thanks Alex.
-*Added note for collapsed bridge on North Esk (Lower)
+* Added Stonyford gauge, a second for for West Water, seems to have appeared on SEPA although not with a river name.  Calibrated for Low and Medium only.  Thanks Alex.
+*  note for collapsed bridge on North Esk (Lower)
 
 
 # 06 Dec 2025
