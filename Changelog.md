@@ -1,5 +1,16 @@
 # 07 Dec 2026
 * Kelvin High was 1.0 now 1.2.  vhigh was 1.4 now 1.6. Thanks to Ben Dryden
+* Gryfe thanks to Ben Dryden
+```
+Gryfe | old | new
+-- | -- | --
+scrape | 0.3 | 0.5
+low | 0.45 | 0.6
+medium | 0.5 | 0.7
+high | 0.6 | 0.8
+vhigh | 0.8 | 0.9
+huge | 1 | 1
+```
 
 # 01 Feb 2026
 * Added Stonyford gauge, a second for for West Water, seems to have appeared on SEPA although not with a river name.  Calibrated for Low and Medium only.  Thanks Alex.
