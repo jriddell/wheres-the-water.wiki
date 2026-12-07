@@ -1,3 +1,6 @@
+# 07 Dec 2026
+* Kelvin High was 1.0 now 1.2.  vhigh was 1.4 now 1.6. Thanks to Ben Dryden
+
 # 01 Feb 2026
 * Added Stonyford gauge, a second for for West Water, seems to have appeared on SEPA although not with a river name.  Calibrated for Low and Medium only.  Thanks Alex.
 *  note for collapsed bridge on North Esk (Lower)
