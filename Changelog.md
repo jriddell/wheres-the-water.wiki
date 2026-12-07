@@ -11,6 +11,27 @@ high | 0.6 | 0.8
 vhigh | 0.8 | 0.9
 huge | 1 | 1
 ```
+```
+minnoch middle  | old | new
+-- | -- | --
+scrape | 1 | 0.8
+low | 1.3 | 1.1
+medium | 1.5 | 1.2
+high | 1.8 | 1.5
+vhigh | 2 | 1.8
+huge | 2.5 | 2
+```
+```
+Minnoch Lower | Current | New
+scrape | 0.7 | 0.8
+low | 0.8 | 1
+medium | 1.5 | 1.4
+high | 1.8 | 1.8
+vhigh | 2 | 2.1
+huge | 2.5 | 2.5
+```
+
+
 
 # 01 Feb 2026
 * Added Stonyford gauge, a second for for West Water, seems to have appeared on SEPA although not with a river name.  Calibrated for Low and Medium only.  Thanks Alex.
